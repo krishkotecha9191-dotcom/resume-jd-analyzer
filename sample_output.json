@@ -1,0 +1,14 @@
+{
+  "match_score": 68,
+  "matching_skills": ["Python"],
+  "missing_skills": ["Few-shot prompting", "Chain-of-Thought (CoT)", "JSON structured outputs", "Git"],
+  "strengths": [
+    "Strong foundational CS coursework (OOP, DBMS, Data Structures).",
+    "Demonstrated problem-solving mindset through organizing coding events."
+  ],
+  "improvement_tips": [
+    "Explicitly mention Git/GitHub and any Python scripts or AI projects.",
+    "Add a project demonstrating structured JSON outputs with an LLM API.",
+    "Highlight any prompt engineering techniques used (system prompts, few-shot examples)."
+  ]
+}
